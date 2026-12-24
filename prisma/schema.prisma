@@ -15,7 +15,7 @@ model Admin {
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
 
-  @@map("admin")
+  @@map("Admin")
 }
 
 model Category {
@@ -31,7 +31,7 @@ model Category {
 
   products    Product[]
 
-  @@map("category")
+  @@map("Category")
 }
 
 model Product {
@@ -64,7 +64,7 @@ model Product {
   @@index([isFeatured])
   @@index([isBestSeller])
 
-  @@map("product")
+  @@map("Product")
 }
 
 model ProductImage {
@@ -80,7 +80,7 @@ model ProductImage {
   @@index([productId])
   @@index([colorName])
 
-  @@map("productimage")
+  @@map("ProductImage")
 }
 
 model ProductColor {
@@ -94,7 +94,7 @@ model ProductColor {
   @@unique([productId, name])
   @@index([productId])
 
-  @@map("productcolor")
+  @@map("ProductColor")
 }
 
 model ProductSize {
@@ -107,7 +107,7 @@ model ProductSize {
   @@unique([productId, size])
   @@index([productId])
 
-  @@map("productsize")
+  @@map("ProductSize")
 }
 
 model Order {
@@ -130,7 +130,7 @@ model Order {
   @@index([status])
   @@index([createdAt])
 
-  @@map("order")
+  @@map("Order")
 }
 
 model OrderItem {
@@ -154,7 +154,7 @@ model OrderItem {
   @@index([orderId])
   @@index([productId])
 
-  @@map("orderitem")
+  @@map("OrderItem")
 }
 
 model Setting {
@@ -170,5 +170,5 @@ model Setting {
   favicon        String?
   updatedAt      DateTime @updatedAt
 
-  @@map("setting")
+  @@map("Setting")
 }
