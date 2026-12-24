@@ -18,7 +18,7 @@ model Admin {
   @@map("admin")
 }
 
-model category {
+model Category {
   id          Int       @id @default(autoincrement())
   name        String    @unique
   slug        String    @unique
